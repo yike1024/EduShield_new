@@ -10,7 +10,7 @@
     "test": "node --test src/scripts/*.test.mjs"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.3",
+    "@astrojs/sitemap": "^3.7.8",
     "@fontsource-variable/jetbrains-mono": "^5.1.0",
     "@fontsource-variable/outfit": "^5.1.0",
     "astro": "^6.4.8"
